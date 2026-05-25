@@ -1,0 +1,10 @@
+{
+  "name": "smart-city-teaching-api",
+  "version": "1.0.0",
+  "description": "智慧城市教材配套本地接口服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

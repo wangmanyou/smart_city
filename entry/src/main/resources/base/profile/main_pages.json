@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/ParkingPage",
+    "pages/PaymentPage",
+    "pages/AppointmentPage",
+    "pages/SettingsPage",
+    "pages/MetroPage",
+    "pages/BusPage",
+    "pages/MessagePage"
+  ]
+}
